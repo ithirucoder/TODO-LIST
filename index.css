@@ -1,0 +1,92 @@
+*{
+    margin:0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: none;
+    user-select: none;
+}
+body{
+ background-color:#eca195  ;
+}
+#heading{
+    display: flex;
+    margin-top:25px;
+    justify-content: center;
+    
+}
+#heading h1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 900;
+}
+.box{
+    display: flex;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0px 0px 0px ;
+    padding: 0px 15px;
+    
+}
+
+#input_data{
+    width:50%;
+    min-width: 35%;
+    height: 40px;
+    box-shadow: 0px 0px 12px  #e16e5a ;
+    border: none;
+    border-radius: 20px;
+    padding: 5px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    outline:none;
+}
+button{
+    margin: 0px 0px 0px 25px;
+    height: 50px;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0px 0px 12px #e16e5a;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 560;
+}
+#Submit{
+    color: #ffffff;
+    background-color: #18181b;
+}
+#Submit:hover{
+    color: whitesmoke;
+    background-color:#3e3e3f;
+}
+#delete{
+    color: #ffffff;
+    background-color:#dc2626 ;
+}
+#delete:hover{
+     background-color: #b91c1c;
+}
+#output{
+    display: flex;
+    height: 300px;
+    justify-content: center;
+    align-items:center;
+    
+}
+#out:has(li){
+    height: 100px;
+    width:550px;
+    padding: 25px 15px 25px 25px;
+    list-style: none;
+    border: none;
+    border-radius:10px ;
+    background-color: #f6d3cd ;
+    
+}
+#out li{
+    font-family:sans-serif;
+    margin:0px 0px 0px 0px;
+    padding: 15px 10px 15px 15px;
+}
+#out li:hover{
+    background-color:#ecaba1;
+    border-radius: 10px;
+    animation-duration: 10s;
+}
